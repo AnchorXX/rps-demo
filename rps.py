@@ -16,11 +16,9 @@ elif user_action == "rock":
         print("Rock smashes scissors! You win!")
     else:
         print("Paper covers rock! You lose.")
-elif user_action == "paper":
-    if ai_action == "paper":
-        print("Paper covers rock! You win!")
-    else:
-        print("Scissors cuts paper! You lose.")
+elif user_action =="paper":
+	if ai_action == "rock":
+	 print("paper cover rock! You win!")
 elif user_action == "scissors":
     if ai_action == "paper":
         print("Scissors cuts paper! You win!")
